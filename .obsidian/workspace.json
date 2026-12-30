@@ -15,7 +15,10 @@
               "state": {
                 "file": "4-SYSTEM/Skills/transclusion/SKILL.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "SKILL"
